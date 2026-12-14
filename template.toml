@@ -1,0 +1,65 @@
+# Limonluk ($id) for jjui — https://limonluk.com
+# Based on jjui's built-in default theme, recoloured with the Limonluk palette.
+
+[colors]
+"syntax keyword" = { fg = "$magenta", bold = true }
+"syntax string" = "$green"
+"syntax number" = "$yellow"
+"syntax comment" = { fg = "$brightBlack", italic = true }
+"syntax function" = "$blue"
+"syntax type" = "$cyan"
+dimmed = "$brightBlack"
+title = { fg = "$magenta", bold = true }
+shortcut = "$magenta"
+matched = "$cyan"
+target_marker = { fg = "$base", bg = "$red", bold = true }
+source_marker = { fg = "$base", bg = "$cyan" }
+success = "$green"
+error = "$red"
+"flash:selected" = "$cyan"
+"confirmation text" = { fg = "$magenta", bold = true }
+"confirmation:selected" = { fg = "$base", bg = "$blue", bold = true }
+"confirmation dimmed" = "$white"
+"help title" = { fg = "$green", bold = true }
+"revisions details:selected" = { bg = "$highlightMed", bold = true }
+"revisions details dimmed:selected" = { fg = "$brightCyan" }
+"revisions matched" = { underline = false, reverse = true }
+"revisions object:selected" = { underline = true }
+"revisions checked" = { reverse = true }
+"oplog matched" = { underline = false, reverse = true }
+"revset title" = "$magenta"
+"revset text" = { fg = "$green", bold = true }
+"revset completion" = { bg = "$surface" }
+"revset completion dimmed" = { fg = "$brightBlack" }
+"revset completion text" = { fg = "$green" }
+"revset completion matched" = { fg = "$green", underline = true, bold = true }
+"revset completion:selected" = { bg = "$highlightMed", bold = true }
+"revset completion dimmed:selected" = { fg = "$brightCyan" }
+"revset completion text:selected" = { fg = "$brightGreen" }
+"revset completion matched:selected" = { underline = true, bold = true }
+"file_view title" = "$magenta"
+"file_view text" = { fg = "$green", bold = true }
+"file_view search matched" = { reverse = true }
+"status title" = { fg = "$base", bg = "$magenta", bold = true }
+"git matched" = { fg = "$magenta", bold = true }
+"bookmarks matched" = { fg = "$magenta", bold = true }
+"git remote title" = { fg = "$magenta", bg = "default", bold = true }
+"bookmarks remote title" = { fg = "$magenta", bg = "default", bold = true }
+"git:selected" = { fg = "$cyan", bg = "default", bold = true, underline = false }
+"bookmarks:selected" = { fg = "$cyan", bg = "default", bold = true, underline = false }
+"picker dimmed" = { fg = "$brightBlack" }
+"picker matched" = { underline = true }
+"picker:selected" = { fg = "$cyan", bg = "$highlightMed", bold = true, underline = false }
+"comment header" = { fg = "$magenta", bold = true }
+"comment dimmed" = "$brightBlack"
+"comment error" = "$red"
+":selected" = { bg = "$highlightMed" }
+"comment:selected" = { bg = "$highlightMed" }
+"git title" = { fg = "$base", bg = "$blue", bold = true }
+"bookmarks title" = { fg = "$base", bg = "$blue", bold = true }
+
+[light]
+background_blend = 0.4
+
+[dark]
+background_blend = 0.4

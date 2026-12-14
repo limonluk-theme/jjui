@@ -1,0 +1,65 @@
+# Limonluk (limonluk-gece) for jjui — https://limonluk.com
+# Based on jjui's built-in default theme, recoloured with the Limonluk palette.
+
+[colors]
+"syntax keyword" = { fg = "#ca8ace", bold = true }
+"syntax string" = "#7dbd7f"
+"syntax number" = "#ebc669"
+"syntax comment" = { fg = "#7a7693", italic = true }
+"syntax function" = "#6ea1e2"
+"syntax type" = "#6ac9ce"
+dimmed = "#7a7693"
+title = { fg = "#ca8ace", bold = true }
+shortcut = "#ca8ace"
+matched = "#6ac9ce"
+target_marker = { fg = "#191724", bg = "#e8777d", bold = true }
+source_marker = { fg = "#191724", bg = "#6ac9ce" }
+success = "#7dbd7f"
+error = "#e8777d"
+"flash:selected" = "#6ac9ce"
+"confirmation text" = { fg = "#ca8ace", bold = true }
+"confirmation:selected" = { fg = "#191724", bg = "#6ea1e2", bold = true }
+"confirmation dimmed" = "#bdbad3"
+"help title" = { fg = "#7dbd7f", bold = true }
+"revisions details:selected" = { bg = "#403d52", bold = true }
+"revisions details dimmed:selected" = { fg = "#96e8ec" }
+"revisions matched" = { underline = false, reverse = true }
+"revisions object:selected" = { underline = true }
+"revisions checked" = { reverse = true }
+"oplog matched" = { underline = false, reverse = true }
+"revset title" = "#ca8ace"
+"revset text" = { fg = "#7dbd7f", bold = true }
+"revset completion" = { bg = "#1f1d2e" }
+"revset completion dimmed" = { fg = "#7a7693" }
+"revset completion text" = { fg = "#7dbd7f" }
+"revset completion matched" = { fg = "#7dbd7f", underline = true, bold = true }
+"revset completion:selected" = { bg = "#403d52", bold = true }
+"revset completion dimmed:selected" = { fg = "#96e8ec" }
+"revset completion text:selected" = { fg = "#a5e0a5" }
+"revset completion matched:selected" = { underline = true, bold = true }
+"file_view title" = "#ca8ace"
+"file_view text" = { fg = "#7dbd7f", bold = true }
+"file_view search matched" = { reverse = true }
+"status title" = { fg = "#191724", bg = "#ca8ace", bold = true }
+"git matched" = { fg = "#ca8ace", bold = true }
+"bookmarks matched" = { fg = "#ca8ace", bold = true }
+"git remote title" = { fg = "#ca8ace", bg = "default", bold = true }
+"bookmarks remote title" = { fg = "#ca8ace", bg = "default", bold = true }
+"git:selected" = { fg = "#6ac9ce", bg = "default", bold = true, underline = false }
+"bookmarks:selected" = { fg = "#6ac9ce", bg = "default", bold = true, underline = false }
+"picker dimmed" = { fg = "#7a7693" }
+"picker matched" = { underline = true }
+"picker:selected" = { fg = "#6ac9ce", bg = "#403d52", bold = true, underline = false }
+"comment header" = { fg = "#ca8ace", bold = true }
+"comment dimmed" = "#7a7693"
+"comment error" = "#e8777d"
+":selected" = { bg = "#403d52" }
+"comment:selected" = { bg = "#403d52" }
+"git title" = { fg = "#191724", bg = "#6ea1e2", bold = true }
+"bookmarks title" = { fg = "#191724", bg = "#6ea1e2", bold = true }
+
+[light]
+background_blend = 0.4
+
+[dark]
+background_blend = 0.4
